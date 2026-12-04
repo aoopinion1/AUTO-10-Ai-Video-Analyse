@@ -2,8 +2,16 @@ name: AUTO-10 Auto Viral Clip Generator Pipeline
 
 on:
   schedule:
-    # Runs 6 times a day (staggered at :20 to run after ai_video_explainer_engine)
-    - cron: '0 */2 * * *'
+    - cron: '13 0 * * *'
+    - cron: '37 2 * * *'
+    - cron: '8 5 * * *'
+    - cron: '42 7 * * *'
+    - cron: '19 10 * * *'
+    - cron: '51 12 * * *'
+    - cron: '6 15 * * *'
+    - cron: '33 17 * * *'
+    - cron: '24 20 * * *'
+    - cron: '47 22 * * *'
   workflow_dispatch: # Allows manual "Run workflow" trigger anytime
 
 jobs:
