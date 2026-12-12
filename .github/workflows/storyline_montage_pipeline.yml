@@ -83,7 +83,7 @@
 
 #           python storyline_viral_montage_generator.py
 
-name: AUTO-10 Movie Explanation
+name: AUTO-10 Movie Explanation part 3
 
 on:
   schedule:
