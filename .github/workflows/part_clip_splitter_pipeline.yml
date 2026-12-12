@@ -77,7 +77,7 @@
 
 #           python part_clip_splitter_generator.py
 
-name: AUTO-10 Movie Explanation
+name: AUTO-10 Movie Explanation part 2
 
 on:
   schedule:
