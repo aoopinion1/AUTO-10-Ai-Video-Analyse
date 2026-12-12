@@ -84,7 +84,7 @@
 #           python auto_viral_clip_generator.py
 
 
-name: AUTO-10 Movie Explanation
+name: AUTO-10 Movie Explanation Part 1
 
 on:
   schedule:
