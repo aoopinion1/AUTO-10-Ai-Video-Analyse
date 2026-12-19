@@ -154,6 +154,7 @@ jobs:
           CLIENT_ID: ${{ secrets.CLIENT_ID }}
           CLIENT_SECRET: ${{ secrets.CLIENT_SECRET }}
           WHISPER_MODEL: ${{ secrets.WHISPER_MODEL || 'medium' }}
+          BG_URL: ${{ 'https://drive.google.com/uc?export=download&id=1ji30vNIbUFytZ-0PRtw9RgabMZ9wmidI' }}
         run: |
           cd auto10_engine
           # Write environment variables expanding them properly:
